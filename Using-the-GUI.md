@@ -60,6 +60,7 @@ This button sets all the settings needed for a UIL competition.
 
 - 2 Hours Contest Time
 - 40 Team Accounts, 5 Judge Accounts (can auto judge and manually judge all problems), 1 Scoreboard, 1 Administrator
+> All passwords will be printed to the console
 - Sets default UIL scoring (+60 for correct, -5 for every wrong if problem is correct at the end)
 - Sets the default languages that can be used to Java, C++, and Perl
 
