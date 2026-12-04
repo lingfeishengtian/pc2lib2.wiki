@@ -183,7 +183,7 @@ This is the bridge from exploration to implementation: once the internal object 
 
 The next question is whether adding a problem is enough to persist the change. Search for `storeConfiguration` in `InternalContest`.
 
-![Configuration persistence in Java and bytecode, including storage initialization below](https://raw.githubusercontent.com/wiki/lingfeishengtian/pc2lib2/assets/pc2-bytecode/06-store-configuration.png)
+![Configuration persistence in Java and bytecode, including storage initialization below](https://raw.githubusercontent.com/wiki/lingfeishengtian/pc2lib2/assets/pc2-bytecode/06-configuration-persistence.png)
 
 *This short method is a particularly clear example of turning stack operations back into a Java expression.*
 
